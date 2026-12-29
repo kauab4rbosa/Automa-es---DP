@@ -83,3 +83,8 @@ com `run_script` ligado, boa parte disso é possível. A auditoria usa caixas re
 - **Verificado:** protocolo MCP e validação das entradas com InDesign simulado; `motor.jsx` é ES3 válido; suas propriedades e enums
   foram conferidos com as definições de tipo do InDesign 2023; serialização e restauração de preferências rodam no Node.
 - **Não verificado:** comportamento no InDesign real, ponte COM e `instalar.ps1`. O autoteste cobre os dois primeiros.
+
+## Skill
+
+`skill/diagramador-indesign` ensina o Claude a conduzir o projeto com estas ferramentas e a instalar e testar o servidor.
+No pacote `.skill`, uma cópia desta pasta vai em `scripts/indesign-mcp`.
